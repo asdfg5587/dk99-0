@@ -1,0 +1,78 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <link rel="stylesheet" href="style.css"> 
+     
+     
+    <title>Document</title> 
+</head> 
+<body id="bo"> 
+    <!-- this div for baick content --> 
+    <div id="contener"> 
+         
+        <div id="bar"> 
+            <h2>TITLE :)</h2> 
+            <ul> 
+                <li style="background-color: rgba(255, 255, 0, 0.824);">Home</li> 
+                <li>Anmie</li> 
+                <li>Profile</li> 
+                <li>other</li> 
+            </ul> 
+ 
+        </div> 
+        <div id="content-photo"> 
+           
+            <h3 style="" id="h3-marg"> <span style=""  class="ah-dynamic-typed-text">Ahmed Hammadi..</span> <br>Lorem ipsumet consectetur <br> 
+            Lorem ipsum, dolor sit amet consectetur <br> 
+             </h3> 
+            <img src="photo_2026-01-31_10-07-53.jpg" alt="" id="photo1"> 
+        </div> 
+ 
+ 
+<div id="soo"> 
+    <img src="fsf3w.png" alt="" srcset="" id="soo-img" style="width: 120px;height: 120px; "> 
+</div> 
+    </div> 
+<style> 
+  .ah-dynamic-typed-text { 
+    /* يفضل استخدام خطوط ثابتة العرض لضمان دقة تأثير الكتابة */ 
+    font-family: 'Courier New', Courier, monospace;  
+    font-weight: bold; 
+    font-size: 1.5rem; 
+    color: #c8ff00; 
+     
+    position: relative; 
+    display: inline-block; /* لضمان استجابة العرض بشكل صحيح */ 
+    white-space: nowrap; 
+    overflow: hidden; 
+    width: 0; 
+     
+    border-right: 4px solid #0984e3;  
+     
+    animation:  
+      ah-writing-flow 4s steps(15) infinite, /* سرعة الكتابة */ 
+      ah-cursor-blink 0.6s step-end infinite; 
+  } 
+ 
+  /* حركة الكتابة المعدلة لتناسب طول "ahmed hammadi" */ 
+  @keyframes ah-writing-flow { 
+    0%, 10% { width: 0; } 
+    50%, 80% { width: 15ch; } /* القيمة 15 تغطي الاسم مع المسافة */ 
+    90%, 100% { width: 0; } 
+  } 
+ 
+  /* وميض المؤشر */ 
+  @keyframes ah-cursor-blink { 
+    from, to { border-color: transparent; } 
+    50% { border-color: #cdff06; } 
+  } 
+  .ah-dynamic-typed-text::selection { 
+    background-color: #d9ff00; /* لون أزرق مثل لون المؤشر */ 
+    color: rgb(255, 255, 255); 
+} 
+</style> 
+</body> 
+</html>
